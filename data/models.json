@@ -332,21 +332,6 @@
       "cacheCreationCostPerMillion": 6.25
     }
   },
-  "Claude Opus 4.8 (fast mode) (preview)": {
-    "name": "Claude Opus 4.8 (fast mode) (preview)",
-    "provider": "Anthropic",
-    "release_status": "GA",
-    "multiplier_paid": "",
-    "multiplier_free": "",
-    "pricing": {
-      "releaseStatus": "GA",
-      "category": "Powerful",
-      "inputCostPerMillion": 10.0,
-      "cachedInputCostPerMillion": 1.0,
-      "outputCostPerMillion": 50.0,
-      "cacheCreationCostPerMillion": 12.5
-    }
-  },
   "Claude Opus 5.5": {
     "name": "Claude Opus 5.5",
     "provider": "Anthropic",

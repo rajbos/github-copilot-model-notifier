@@ -6,7 +6,14 @@
     <description>Notifications about changes to GitHub Copilot models including new models, removed models, and multiplier changes.</description>
     <language>en-us</language>
     <atom:link href="https://rajbos.github.io/github-copilot-model-notifier/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 20 Nov 2026 08:07:53 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:10:14 GMT</lastBuildDate>
+    <item>
+      <title>Model Update: 2026-12-02</title>
+      <link>https://github.com/rajbos/github-copilot-model-notifier/releases/tag/models-2026-12-02-081014</link>
+      <description>&lt;ul&gt;&lt;li&gt;**Model removed**: Claude Opus 4.8 (fast mode) (preview)&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 08:10:14 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/rajbos/github-copilot-model-notifier/releases/tag/models-2026-12-02-081014</guid>
+    </item>
     <item>
       <title>Model Update: 2026-11-20</title>
       <link>https://github.com/rajbos/github-copilot-model-notifier/releases/tag/models-2026-11-20-080753</link>
@@ -349,13 +356,6 @@
       <description>&lt;ul&gt;&lt;li&gt;**New model added**: Gemini 3.5 Flash (Provider: Google), Multiplier: 14&lt;/li&gt;&lt;/ul&gt;</description>
       <pubDate>Wed, 20 May 2026 09:09:45 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/rajbos/github-copilot-model-notifier/releases/tag/models-2026-05-20-090945</guid>
-    </item>
-    <item>
-      <title>Model Update: 2026-05-16</title>
-      <link>https://github.com/rajbos/github-copilot-model-notifier/releases/tag/models-2026-05-16-083656</link>
-      <description>&lt;ul&gt;&lt;li&gt;**Model removed**: Grok Code Fast 1&lt;/li&gt;&lt;/ul&gt;</description>
-      <pubDate>Sat, 16 May 2026 08:36:56 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/rajbos/github-copilot-model-notifier/releases/tag/models-2026-05-16-083656</guid>
     </item>
   </channel>
 </rss>
