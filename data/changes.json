@@ -706,5 +706,15 @@
     "items": [
       "**Model removed**: Claude Opus 4.8 (fast mode) (preview)"
     ]
+  },
+  {
+    "date": "2026-12-03 08:10 UTC",
+    "pub_date": "Thu, 03 Dec 2026 08:10:17 GMT",
+    "title": "Model Update: 2026-12-03",
+    "tag": "models-2026-12-03-081017",
+    "items": [
+      "**Gemini 4 Argon**: Pricing changed from '$2 in / $10 out per 1M tokens' to '$4 in / $20 out per 1M tokens'",
+      "**Gemini 4 Carbon**: Pricing changed from '$2 in / $10 out per 1M tokens' to '$4 in / $20 out per 1M tokens'"
+    ]
   }
 ]

@@ -415,9 +415,9 @@
     "pricing": {
       "releaseStatus": "GA",
       "category": "Powerful",
-      "inputCostPerMillion": 2.0,
-      "cachedInputCostPerMillion": 0.1,
-      "outputCostPerMillion": 10.0
+      "inputCostPerMillion": 4.0,
+      "cachedInputCostPerMillion": 0.2,
+      "outputCostPerMillion": 20.0
     }
   },
   "Gemini 4 Carbon": {
@@ -429,9 +429,9 @@
     "pricing": {
       "releaseStatus": "GA",
       "category": "Powerful",
-      "inputCostPerMillion": 2.0,
-      "cachedInputCostPerMillion": 0.1,
-      "outputCostPerMillion": 10.0
+      "inputCostPerMillion": 4.0,
+      "cachedInputCostPerMillion": 0.2,
+      "outputCostPerMillion": 20.0
     }
   },
   "Gemini 4 Hydrogen": {

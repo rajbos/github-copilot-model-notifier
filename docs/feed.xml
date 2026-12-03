@@ -6,7 +6,14 @@
     <description>Notifications about changes to GitHub Copilot models including new models, removed models, and multiplier changes.</description>
     <language>en-us</language>
     <atom:link href="https://rajbos.github.io/github-copilot-model-notifier/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 08:10:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:10:17 GMT</lastBuildDate>
+    <item>
+      <title>Model Update: 2026-12-03</title>
+      <link>https://github.com/rajbos/github-copilot-model-notifier/releases/tag/models-2026-12-03-081017</link>
+      <description>&lt;ul&gt;&lt;li&gt;**Gemini 4 Argon**: Pricing changed from '$2 in / $10 out per 1M tokens' to '$4 in / $20 out per 1M tokens'&lt;/li&gt;&lt;li&gt;**Gemini 4 Carbon**: Pricing changed from '$2 in / $10 out per 1M tokens' to '$4 in / $20 out per 1M tokens'&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 08:10:17 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/rajbos/github-copilot-model-notifier/releases/tag/models-2026-12-03-081017</guid>
+    </item>
     <item>
       <title>Model Update: 2026-12-02</title>
       <link>https://github.com/rajbos/github-copilot-model-notifier/releases/tag/models-2026-12-02-081014</link>
@@ -349,13 +356,6 @@
       <description>&lt;ul&gt;&lt;li&gt;**Model removed**: Goldeneye&lt;/li&gt;&lt;/ul&gt;</description>
       <pubDate>Thu, 28 May 2026 09:17:20 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/rajbos/github-copilot-model-notifier/releases/tag/models-2026-05-28-091720</guid>
-    </item>
-    <item>
-      <title>Model Update: 2026-05-20</title>
-      <link>https://github.com/rajbos/github-copilot-model-notifier/releases/tag/models-2026-05-20-090945</link>
-      <description>&lt;ul&gt;&lt;li&gt;**New model added**: Gemini 3.5 Flash (Provider: Google), Multiplier: 14&lt;/li&gt;&lt;/ul&gt;</description>
-      <pubDate>Wed, 20 May 2026 09:09:45 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/rajbos/github-copilot-model-notifier/releases/tag/models-2026-05-20-090945</guid>
     </item>
   </channel>
 </rss>
