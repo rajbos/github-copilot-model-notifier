@@ -6,7 +6,14 @@
     <description>Notifications about changes to GitHub Copilot models including new models, removed models, and multiplier changes.</description>
     <language>en-us</language>
     <atom:link href="https://rajbos.github.io/github-copilot-model-notifier/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 08:10:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:08:17 GMT</lastBuildDate>
+    <item>
+      <title>Model Update: 2026-12-12</title>
+      <link>https://github.com/rajbos/github-copilot-model-notifier/releases/tag/models-2026-12-12-080817</link>
+      <description>&lt;ul&gt;&lt;li&gt;**New model added**: GPT-6.3 Astra (Provider: OpenAI), Pricing: $8 in / $40 out per 1M tokens&lt;/li&gt;&lt;/ul&gt;</description>
+      <pubDate>Sat, 12 Dec 2026 08:08:17 GMT</pubDate>
+      <guid isPermaLink="true">https://github.com/rajbos/github-copilot-model-notifier/releases/tag/models-2026-12-12-080817</guid>
+    </item>
     <item>
       <title>Model Update: 2026-12-03</title>
       <link>https://github.com/rajbos/github-copilot-model-notifier/releases/tag/models-2026-12-03-081017</link>
@@ -349,13 +356,6 @@
       <description>&lt;ul&gt;&lt;li&gt;**New model added**: Claude Opus 4.8 (Provider: Anthropic)&lt;/li&gt;&lt;/ul&gt;</description>
       <pubDate>Fri, 29 May 2026 09:12:42 GMT</pubDate>
       <guid isPermaLink="true">https://github.com/rajbos/github-copilot-model-notifier/releases/tag/models-2026-05-29-091242</guid>
-    </item>
-    <item>
-      <title>Model Update: 2026-05-28</title>
-      <link>https://github.com/rajbos/github-copilot-model-notifier/releases/tag/models-2026-05-28-091720</link>
-      <description>&lt;ul&gt;&lt;li&gt;**Model removed**: Goldeneye&lt;/li&gt;&lt;/ul&gt;</description>
-      <pubDate>Thu, 28 May 2026 09:17:20 GMT</pubDate>
-      <guid isPermaLink="true">https://github.com/rajbos/github-copilot-model-notifier/releases/tag/models-2026-05-28-091720</guid>
     </item>
   </channel>
 </rss>
