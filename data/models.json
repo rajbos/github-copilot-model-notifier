@@ -370,21 +370,6 @@
       "cacheCreationCostPerMillion": 5.0
     }
   },
-  "Claude Fable 5": {
-    "name": "Claude Fable 5",
-    "provider": "Anthropic",
-    "release_status": "",
-    "multiplier_paid": "",
-    "multiplier_free": "",
-    "pricing": {
-      "releaseStatus": "GA",
-      "category": "Powerful",
-      "inputCostPerMillion": 10.0,
-      "cachedInputCostPerMillion": 1.0,
-      "outputCostPerMillion": 50.0,
-      "cacheCreationCostPerMillion": 12.5
-    }
-  },
   "Claude Fable 5.1": {
     "name": "Claude Fable 5.1",
     "provider": "Anthropic",
@@ -413,34 +398,6 @@
       "cachedInputCostPerMillion": 0.2,
       "outputCostPerMillion": 40.0,
       "cacheCreationCostPerMillion": 10.0
-    }
-  },
-  "Gemini 3.8 Flash": {
-    "name": "Gemini 3.8 Flash",
-    "provider": "Google",
-    "release_status": "GA",
-    "multiplier_paid": "",
-    "multiplier_free": "",
-    "pricing": {
-      "releaseStatus": "GA",
-      "category": "Versatile",
-      "inputCostPerMillion": 0.75,
-      "cachedInputCostPerMillion": 0.075,
-      "outputCostPerMillion": 3.75
-    }
-  },
-  "Gemini 4 Argon": {
-    "name": "Gemini 4 Argon",
-    "provider": "Google",
-    "release_status": "GA",
-    "multiplier_paid": "",
-    "multiplier_free": "",
-    "pricing": {
-      "releaseStatus": "GA",
-      "category": "Powerful",
-      "inputCostPerMillion": 4.0,
-      "cachedInputCostPerMillion": 0.2,
-      "outputCostPerMillion": 20.0
     }
   },
   "Gemini 4 Carbon": {
@@ -487,27 +444,6 @@
   },
   "Grok 4.5": {
     "name": "Grok 4.5",
-    "provider": "xAI",
-    "release_status": "GA",
-    "multiplier_paid": "",
-    "multiplier_free": "",
-    "pricing": {
-      "releaseStatus": "GA",
-      "category": "Versatile",
-      "inputCostPerMillion": 2.0,
-      "cachedInputCostPerMillion": 0.5,
-      "outputCostPerMillion": 6.0,
-      "threshold": "\u2264 200K",
-      "longContext": {
-        "inputCostPerMillion": 4.0,
-        "cachedInputCostPerMillion": 1.0,
-        "outputCostPerMillion": 12.0,
-        "threshold": "> 200K"
-      }
-    }
-  },
-  "Grok 4.6": {
-    "name": "Grok 4.6",
     "provider": "xAI",
     "release_status": "GA",
     "multiplier_paid": "",
@@ -609,6 +545,20 @@
       "inputCostPerMillion": 3.0,
       "cachedInputCostPerMillion": 0.3,
       "outputCostPerMillion": 15.0
+    }
+  },
+  "Kimi K3.1 Pro": {
+    "name": "Kimi K3.1 Pro",
+    "provider": "",
+    "release_status": "GA",
+    "multiplier_paid": "",
+    "multiplier_free": "",
+    "pricing": {
+      "releaseStatus": "GA",
+      "category": "Powerful",
+      "inputCostPerMillion": 2.0,
+      "cachedInputCostPerMillion": 0.2,
+      "outputCostPerMillion": 10.0
     }
   }
 }
