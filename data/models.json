@@ -340,6 +340,21 @@
       "cacheCreationCostPerMillion": 2.5
     }
   },
+  "Claude Sonnet 5.6": {
+    "name": "Claude Sonnet 5.6",
+    "provider": "Anthropic",
+    "release_status": "GA",
+    "multiplier_paid": "",
+    "multiplier_free": "",
+    "pricing": {
+      "releaseStatus": "GA",
+      "category": "Versatile",
+      "inputCostPerMillion": 2.0,
+      "cachedInputCostPerMillion": 0.1,
+      "outputCostPerMillion": 10.0,
+      "cacheCreationCostPerMillion": 2.5
+    }
+  },
   "Claude Opus 4.8": {
     "name": "Claude Opus 4.8",
     "provider": "Anthropic",
@@ -359,6 +374,21 @@
     "name": "Claude Opus 5.5",
     "provider": "Anthropic",
     "release_status": "GA",
+    "multiplier_paid": "",
+    "multiplier_free": "",
+    "pricing": {
+      "releaseStatus": "GA",
+      "category": "Powerful",
+      "inputCostPerMillion": 4.0,
+      "cachedInputCostPerMillion": 0.2,
+      "outputCostPerMillion": 20.0,
+      "cacheCreationCostPerMillion": 5.0
+    }
+  },
+  "Claude Opus 5.6": {
+    "name": "Claude Opus 5.6",
+    "provider": "Anthropic",
+    "release_status": "",
     "multiplier_paid": "",
     "multiplier_free": "",
     "pricing": {
